@@ -1,0 +1,64 @@
+# =============== Unity Generated Files (Unity에서 생성되는 파일) ===============
+# Build 결과물
+/[Bb]uilds/
+
+# Unity 임시 및 라이브러리 파일
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/Assets/AssetStoreTools/
+/Assets/Plugins/Editor/AssetStoreTools/
+
+# Unity Local Settings (로컬 환경 설정)
+/[Ss]ettings/
+/Packages/manifest.json.orig
+/Packages/lock/
+
+# 로그 및 충돌 보고서
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/CrashReports/
+
+# =============== Visual Studio / Rider (IDE에서 생성되는 파일) ===============
+# Visual Studio
+/ExportedObj/
+.vs/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.sln.DotSettings
+*.user
+*.userprefs
+*.DS_Store
+
+# JetBrains Rider
+.idea/
+
+# =============== Mac / Linux Files (운영체제에서 생성되는 파일) ===============
+# macOS
+.DS_Store
+
+# Linux
+/thumbs.db
+
+# =============== 큰 파일 (Git LFS 권장) ===============
+# Git LFS를 사용하지 않는다면 제외
+# *.fbx
+# *.psd
+# *.tga
+# *.dds
+# *.mat
+# *.asset
+# *.unitypackage
+
+# =============== 기타 예외 처리 ===============
+# 파일 이름 앞에 점이 붙는 모든 파일
+.*
+
+# 외부 에셋 스토어 다운로드 관리 파일
+/Assets/AsepriteImporter/
+/Assets/ShaderLibrary/
+/Assets/EasySave/
