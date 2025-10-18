@@ -29,7 +29,7 @@ public class TalkManager : MonoBehaviour
         // Quest Talk
         talkData.Add(10 + 1000, new string[] {  "어서와.:0",
                                                 "이 마을에는 놀라운 전설이 있대.:1",
-                                                "오른쪽 호수로 가봐. 다니엘이 기다리고 있어.:1", });
+                                                "왼쪽 호수로 가봐. 다니엘이 기다리고 있어.:1", });
         talkData.Add(11 + 2000, new string[] {  "여어.:0",
                                                 "못 보던 얼굴인데?:1",
                                                 "호수의 전설이 궁금해서 왔어?:1",

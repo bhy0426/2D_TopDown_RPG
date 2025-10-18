@@ -3,24 +3,28 @@
   "WorkspaceRootPath": "C:\\Projects\\2D_TopDown_RPG\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{0ADD3412-44C3-5A78-0E21-20326217D8FE}|Assembly-CSharp.csproj|c:\\projects\\2d_topdown_rpg\\assets\\scripts\\questmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{0ADD3412-44C3-5A78-0E21-20326217D8FE}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\questmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{0ADD3412-44C3-5A78-0E21-20326217D8FE}|Assembly-CSharp.csproj|c:\\projects\\2d_topdown_rpg\\assets\\scripts\\playeraction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0ADD3412-44C3-5A78-0E21-20326217D8FE}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\playeraction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{0ADD3412-44C3-5A78-0E21-20326217D8FE}|Assembly-CSharp.csproj|C:\\Projects\\2D_TopDown_RPG\\assets\\scripts\\gamemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{0ADD3412-44C3-5A78-0E21-20326217D8FE}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\gamemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{0ADD3412-44C3-5A78-0E21-20326217D8FE}|Assembly-CSharp.csproj|c:\\projects\\2d_topdown_rpg\\assets\\scripts\\questdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{0ADD3412-44C3-5A78-0E21-20326217D8FE}|Assembly-CSharp.csproj|C:\\Projects\\2D_TopDown_RPG\\assets\\scripts\\questmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0ADD3412-44C3-5A78-0E21-20326217D8FE}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\questmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0ADD3412-44C3-5A78-0E21-20326217D8FE}|Assembly-CSharp.csproj|C:\\Projects\\2D_TopDown_RPG\\assets\\scripts\\questdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{0ADD3412-44C3-5A78-0E21-20326217D8FE}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\questdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0ADD3412-44C3-5A78-0E21-20326217D8FE}|Assembly-CSharp.csproj|C:\\Projects\\2D_TopDown_RPG\\assets\\scripts\\typeeffect.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0ADD3412-44C3-5A78-0E21-20326217D8FE}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\typeeffect.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{0ADD3412-44C3-5A78-0E21-20326217D8FE}|Assembly-CSharp.csproj|C:\\Projects\\2D_TopDown_RPG\\assets\\scripts\\talkmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{0ADD3412-44C3-5A78-0E21-20326217D8FE}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\talkmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{0ADD3412-44C3-5A78-0E21-20326217D8FE}|Assembly-CSharp.csproj|C:\\Projects\\2D_TopDown_RPG\\assets\\scripts\\playeraction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{0ADD3412-44C3-5A78-0E21-20326217D8FE}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\playeraction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -30,11 +34,36 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 2,
+          "SelectedChildIndex": 0,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 0,
+              "Title": "PlayerAction.cs",
+              "DocumentMoniker": "C:\\Projects\\2D_TopDown_RPG\\Assets\\Scripts\\PlayerAction.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\PlayerAction.cs",
+              "ToolTip": "C:\\Projects\\2D_TopDown_RPG\\Assets\\Scripts\\PlayerAction.cs",
+              "RelativeToolTip": "Assets\\Scripts\\PlayerAction.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAADMAAABbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T14:39:34.092Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "TypeEffect.cs",
+              "DocumentMoniker": "C:\\Projects\\2D_TopDown_RPG\\Assets\\Scripts\\TypeEffect.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\TypeEffect.cs",
+              "ToolTip": "C:\\Projects\\2D_TopDown_RPG\\Assets\\Scripts\\TypeEffect.cs",
+              "RelativeToolTip": "Assets\\Scripts\\TypeEffect.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAB4AAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T10:32:44.531Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
               "Title": "QuestData.cs",
               "DocumentMoniker": "C:\\Projects\\2D_TopDown_RPG\\Assets\\Scripts\\QuestData.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\QuestData.cs",
@@ -42,8 +71,7 @@
               "RelativeToolTip": "Assets\\Scripts\\QuestData.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAWAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-15T13:51:28.958Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-15T13:51:28.958Z"
             },
             {
               "$type": "Document",
@@ -53,49 +81,33 @@
               "RelativeDocumentMoniker": "Assets\\Scripts\\GameManager.cs",
               "ToolTip": "C:\\Projects\\2D_TopDown_RPG\\Assets\\Scripts\\GameManager.cs",
               "RelativeToolTip": "Assets\\Scripts\\GameManager.cs",
-              "ViewState": "AgIAAAUAAAAAAAAAAAAxwBIAAAAtAAAAAAAAAA==",
+              "ViewState": "AgIAABYAAAAAAAAAAAAAACQAAAAfAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-13T02:46:44.051Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-13T02:46:44.051Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 2,
               "Title": "QuestManager.cs",
               "DocumentMoniker": "C:\\Projects\\2D_TopDown_RPG\\Assets\\Scripts\\QuestManager.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\QuestManager.cs",
               "ToolTip": "C:\\Projects\\2D_TopDown_RPG\\Assets\\Scripts\\QuestManager.cs",
               "RelativeToolTip": "Assets\\Scripts\\QuestManager.cs",
-              "ViewState": "AgIAADAAAAAAAAAAAAAAADIAAAAiAAAAAAAAAA==",
+              "ViewState": "AgIAADcAAAAAAAAAAAAAAEAAAAAQAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-15T13:23:47.464Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-15T13:23:47.464Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 5,
               "Title": "TalkManager.cs",
               "DocumentMoniker": "C:\\Projects\\2D_TopDown_RPG\\Assets\\Scripts\\TalkManager.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\TalkManager.cs",
               "ToolTip": "C:\\Projects\\2D_TopDown_RPG\\Assets\\Scripts\\TalkManager.cs",
               "RelativeToolTip": "Assets\\Scripts\\TalkManager.cs",
-              "ViewState": "AgIAAC4AAAAAAAAAAAAAADwAAABQAAAAAAAAAA==",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAACcAAABDAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-14T13:20:48.662Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "PlayerAction.cs",
-              "DocumentMoniker": "C:\\Projects\\2D_TopDown_RPG\\Assets\\Scripts\\PlayerAction.cs",
-              "RelativeDocumentMoniker": "Assets\\Scripts\\PlayerAction.cs",
-              "ToolTip": "C:\\Projects\\2D_TopDown_RPG\\Assets\\Scripts\\PlayerAction.cs",
-              "RelativeToolTip": "Assets\\Scripts\\PlayerAction.cs",
-              "ViewState": "AgIAABIAAAAAAAAAAAAnwEQAAAAnAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-12T13:39:06.99Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-14T13:20:48.662Z"
             }
           ]
         }
